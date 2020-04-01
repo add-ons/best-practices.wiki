@@ -7,7 +7,7 @@ See xbmc modules in [plugin.video.vrt.nu tests tree](https://github.com/add-ons/
 TBD.
 
 See [plugin.video.vrt.nu workflows](https://github.com/add-ons/plugin.video.vrt.nu/.github/workflows)
-and [CI output](https://github.com/add-ons/plugin.video.vrt.nu/actions?query=workflow:ACI).
+and [CI output](https://github.com/add-ons/plugin.video.vrt.nu/actions?query=workflow:CI).
 
 ## Using Codecov
 TBD.
