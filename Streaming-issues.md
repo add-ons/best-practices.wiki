@@ -5,5 +5,5 @@
   - http://inspectstream.theoplayer.com/
 
 ## Test your stream
-- Test HLS and MPEG-DASH streams
+- Test HLS and MPEG-DASH stream using Flowplayer
   - https://flowplayer.com/developers/tools/stream-tester
