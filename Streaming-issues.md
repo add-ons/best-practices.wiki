@@ -1,12 +1,18 @@
 # Troubleshooting streaming issues
 
 ## Inspect your stream
-- Validate your HLS manifest/stream using the THEOplayer inspectstream tool
-  - http://inspectstream.theoplayer.com/
-
+Validate your HLS manifest/stream using:
+- [DASH-IF's DASH Validator](https://conformance.dashif.org/) (MPEG-DASH only)
+- [THEOplayer inspectstream tool](http://inspectstream.theoplayer.com/) (HLS only)
 
 ## Test your stream
-- Test HLS and MPEG-DASH playback using Flowplayer
-  - https://flowplayer.com/developers/tools/stream-tester
-- Test HLS and MPEG-DASH playback using JW Player
-  - https://www.jwplayer.com/developers/stream-tester/
+Test HLS or MPEG-DASH playback using:
+- [DASH-IF's reference player](https://reference.dashif.org/dash.js/nightly/samples/dash-if-reference-player/index.html) (MPEG-DASH only)
+- [Akamai's player](https://players.akamai.com/players/dashjs)
+- [BitMovin Player](https://bitmovin.com/demos/stream-test)
+- [Flowplayer](https://flowplayer.com/developers/tools/stream-tester)
+- [JW Player](https://www.jwplayer.com/developers/stream-tester/)
+
+## Test other streams
+Sometimes you would simply like to test how other streams perform on the same player:
+- [Flussonic playback test streams](https://flussonic.com/doc/video-playback/dash-playback)
