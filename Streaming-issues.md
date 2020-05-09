@@ -16,8 +16,3 @@ Test HLS or MPEG-DASH playback using:
 ## Test other streams
 Sometimes you would simply like to test how other streams perform on the same player:
 - [Flussonic playback test streams](https://flussonic.com/doc/video-playback/dash-playback)
-
-
-# References to documentation
-- [DASH-IF guidelines](https://dashif.org/guidelines/)
-- [HLS specification](https://tools.ietf.org/html/rfc8216)
