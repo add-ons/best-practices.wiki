@@ -16,3 +16,4 @@ Test HLS or MPEG-DASH playback using:
 ## Test other streams
 Sometimes you would simply like to test how other streams perform on the same player:
 - [Flussonic playback test streams](https://flussonic.com/doc/video-playback/dash-playback)
+- [ITEC's DASH dataset](http://ftp.itec.aau.at/datasets/mmsys12/BigBuckBunny/)
