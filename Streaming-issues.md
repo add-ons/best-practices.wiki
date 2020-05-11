@@ -19,6 +19,7 @@ Test HLS or MPEG-DASH playback using:
 - [JW Player](https://www.jwplayer.com/developers/stream-tester/)
   *([source](https://github.com/jwplayer/jwplayer))*
 - [THEOplayer](https://demo.theoplayer.com/test-your-stream-with-statistics)
+  *([source](https://github.com/THEOplayer))*
 
 ## Test other streams
 Sometimes you would simply like to test how other streams perform on the same player:
