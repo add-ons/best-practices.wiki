@@ -17,6 +17,7 @@ Test HLS or MPEG-DASH playback using:
 - [Flowplayer](https://flowplayer.com/developers/tools/stream-tester)
   *([source](https://github.com/flowplayer/flowplayer))*
 - [JW Player](https://www.jwplayer.com/developers/stream-tester/)
+  *([source](https://github.com/jwplayer/jwplayer))*
 - [THEOplayer](https://demo.theoplayer.com/test-your-stream-with-statistics)
 
 ## Test other streams
