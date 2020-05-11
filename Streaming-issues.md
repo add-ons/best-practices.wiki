@@ -15,6 +15,7 @@ Test HLS or MPEG-DASH playback using:
   *([source](https://github.com/google/shaka-player))*
 - [BitMovin Player](https://bitmovin.com/demos/stream-test)
 - [Flowplayer](https://flowplayer.com/developers/tools/stream-tester)
+  *([source](https://github.com/flowplayer/flowplayer))*
 - [JW Player](https://www.jwplayer.com/developers/stream-tester/)
 - [THEOplayer](https://demo.theoplayer.com/test-your-stream-with-statistics)
 
