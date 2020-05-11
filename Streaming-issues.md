@@ -12,6 +12,7 @@ Test HLS or MPEG-DASH playback using:
 - [BitMovin Player](https://bitmovin.com/demos/stream-test)
 - [Flowplayer](https://flowplayer.com/developers/tools/stream-tester)
 - [JW Player](https://www.jwplayer.com/developers/stream-tester/)
+- [Shaka Player](https://shaka-player-demo.appspot.com/demo/#panel=CUSTOM%20CONTENT)
 
 ## Test other streams
 Sometimes you would simply like to test how other streams perform on the same player:
