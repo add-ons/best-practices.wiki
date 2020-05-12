@@ -1,4 +1,4 @@
-## Using Kodi stub implementation
+## Using a Kodi stub implementation
 Various add-ons are using a set of stub modules in order to test their add-on outside of Kodi.
 
 See xbmc modules in [plugin.video.vrt.nu tests tree](https://github.com/add-ons/plugin.video.vrt.nu/tree/master/tests).
