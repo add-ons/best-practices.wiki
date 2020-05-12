@@ -4,6 +4,7 @@
 Validate your HLS manifest/stream using:
 - [DASH-IF's DASH Validator](https://conformance.dashif.org/) (MPEG-DASH only)
 - [THEOplayer inspectstream tool](http://inspectstream.theoplayer.com/) (HLS only)
+- [Akamai legacy test site](https://players.akamai.com/legacy_site/)
 
 ## Test your stream
 Test HLS or MPEG-DASH playback using:
