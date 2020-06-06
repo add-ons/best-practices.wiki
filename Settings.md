@@ -12,7 +12,7 @@
 - Use brackets and gray colour for additional information related to the setting
   - If you use the [newer (version 1) settings.xml format](https://kodi.wiki/view/Add-on_settings_conversion), you can add a help text
 
-- In case add-on settings override global settings (i.e. `inputstream.adaptive.max_bandwidth`) indicate this in the settings help text (for new settings.xml format) or in gray color right after the settings text.
+- In case add-on settings override global settings (i.e. `inputstream.adaptive.max_bandwidth`) indicate this in gray color or in the help text
   - > Maximum bandwidth in kbps *(overrides Kodi and IA settings)*
 
 - If your setting opens another dialog, or closes the settings after activating, indicate this with an **ellipsis** (…)
