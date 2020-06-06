@@ -10,7 +10,7 @@
   - The *Troubleshooting* section could be subdivided in a *Streaming*, *Cache* and *Log level* subsection
 
 - Use brackets and gray colour for additional information related to the setting
-  - If you use the newer v2 settings.xml format, you can add a help text
+  - If you use the [newer (version 1) settings.xml format](https://kodi.wiki/view/Add-on_settings_conversion), you can add a help text
 
 - In case add-on settings override global settings (i.e. `inputstream.adaptive.max_bandwidth`) indicate this in the settings help text (for new settings.xml format) or in gray color right after the settings text.
   - > Maximum bandwidth in kbps *(overrides Kodi and IA settings)*
