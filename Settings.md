@@ -5,11 +5,15 @@
   - **Integration** - Affecting integration with other add-ons (i.e. IA, YouTube, Up Next, IPTV Manager)
   - **Troubleshooting** - Affecting internals and logging (i.e. InputStream Helper info, clearing tokens or caches, log level)
 
+- Make use of *line separators* (lsep) to subdivide categories
+  - The *Playback* section could be subdivided in a *Subtitles* and a *Streaming* subsection
+  - The *Troubleshooting* section could be subdivided in a *Streaming*, *Cache* and *Log level* subsection
+
 - Use brackets and gray colour for additional information related to the setting
   - If you use the newer v2 settings.xml format, you can add a help text
 
 - In case add-on settings override global settings (i.e. `inputstream.adaptive.max_bandwidth`) indicate this in the settings help text (for new settings.xml format) or in gray color right after the settings text.
   - > Maximum bandwidth in kbps *(overrides Kodi and IA settings)*
 
-- If your setting opens another dialog, or closes the settings after activating, indicate this with a **ellipsis** (…)
+- If your setting opens another dialog, or closes the settings after activating, indicate this with an **ellipsis** (…)
   - > Note that his is a single unicode character, not three dots
