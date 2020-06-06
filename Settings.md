@@ -1,4 +1,4 @@
-- Create distinct categories for your add-on settings, and move "expert" settings to its own category (i.e. Trubleshooting). Typically these would be:
+- Create distinct categories for your add-on settings, and move "expert" settings to its own category (i.e. Troubleshooting). Typically these would be:
   - **Credentials** - User credentials and anything that relates to logging in (i.e. default profile etc)
   - **Interface** - Influences the user interface (i.e. listings, fanart, colouring, items per page)
   - **Playback** - Influencing content playback (i.e. DRM, subtitles, etc.)
