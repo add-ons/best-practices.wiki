@@ -1,3 +1,5 @@
+In general it is better to make good default choices, rather than add options for every choice. However, there are situations where people tend to have different situations (i.e. performance-wise) or use-cases that require settings to differentiate.
+
 - Create distinct categories for your add-on settings, and move "expert" settings to its own category (i.e. Troubleshooting). Typically these would be:
   - **Credentials** - User credentials and anything that relates to logging in (i.e. default profile etc)
   - **Interface** - Influences the user interface (i.e. listings, fanart, colouring, items per page)
