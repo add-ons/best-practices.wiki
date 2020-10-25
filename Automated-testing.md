@@ -6,7 +6,7 @@ See xbmc modules in [plugin.video.vrt.nu tests tree](https://github.com/add-ons/
 ## Using GitHub CI
 Integrating your testing into GitHub CI directly offers quite some advantages, and we have ready-to-go examples for both kodi-addon-checker, sanity checks as well as unit testing and even automated releases.
 
-See [plugin.video.vrt.nu workflows](https://github.com/add-ons/plugin.video.vrt.nu/.github/workflows)
+See [plugin.video.vrt.nu workflows](https://github.com/add-ons/plugin.video.vrt.nu/tree/master/.github/workflows)
 and [CI output](https://github.com/add-ons/plugin.video.vrt.nu/actions?query=workflow:CI).
 
 ## Using Codecov
